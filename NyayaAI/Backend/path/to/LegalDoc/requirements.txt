@@ -5,10 +5,10 @@ python-multipart
 faiss-cpu
 sentence-transformers
 numpy
-pydantic<2.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
 sqlalchemy
 requests
 python-dotenv
 tqdm
-requests
 google-generativeai
